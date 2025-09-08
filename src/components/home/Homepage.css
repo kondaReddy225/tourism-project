@@ -1,0 +1,147 @@
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; /* allow vertical scroll but prevent horizontal */
+  color: white;
+}
+
+/* Homepage wrapper */
+.homepage {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Background video */
+.big-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ensures the video fills without distortion */
+  z-index: -1; /* keeps video behind content */
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+ /* background: rgba(0, 0, 0, 0.4);  semi-transparent background */
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 10; /* keep above video */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.header nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header nav ul li a:hover {
+  color: #ffdd57;
+}
+
+/* Hero Section */
+.hero-box {
+  position: relative;
+  top: 30%;
+  text-align: center;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-box h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.hero-box p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.search-box input {
+  padding: 10px 15px;
+  width: 300px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ffdd57;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+  background: #ffaa00;
+}
+
+/* Packages Section */
+.packages {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.package {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  transition: transform 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+.package:hover {
+  transform: scale(1.1);
+  background: rgba(255, 221, 87, 0.9);
+  color: black;
+}
+
