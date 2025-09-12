@@ -1,0 +1,80 @@
+/* About page background */
+.about-page {
+    background: linear-gradient(135deg, #fceabb, #f8b500); /* warm gradient */
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header styling */
+.header-1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    /* padding: 50px 20px; 
+    background: rgba(0,0,0,0.3);
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    margin-bottom: 40px; */
+}
+
+/* Section cards */
+.about, .choose, .misson, .promise {
+    background-color: #ffffffdd; /* semi-transparent white */
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for sections */
+.about:hover, .choose:hover, .misson:hover, .promise:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Section headings */
+.about h4, .choose h4, .misson h4, .promise h4 {
+    color: #ff6f00;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+/* Paragraph text */
+.about p, .choose p, .misson p, .promise p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Checklist styling for "Why Choose Us" */
+.choose p::before {
+    /* content: " "; */
+    color: #ff6f00;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-1 {
+        font-size: 2rem;
+        padding: 40px 15px;
+    }
+
+    .about, .choose, .misson, .promise {
+        padding: 20px;
+        margin: 15px;
+    }
+}
